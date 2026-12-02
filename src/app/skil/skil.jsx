@@ -97,7 +97,7 @@ export default function Skill() {
                     <div className="flex items-center justify-center">
                         <div className="relative w-full max-w-[550px]">
                             <img
-                                src="./public/images/photo1.jpg"
+                                src="/images/photo1.jpg"
                                 // src="./public/images/photo1.jpg"
                                 alt="Illustration de mon environnement de développement web"
                                 className="h-auto w-full object-contain rounded-3xl"
