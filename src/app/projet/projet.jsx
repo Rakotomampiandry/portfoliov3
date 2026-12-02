@@ -5,9 +5,9 @@ import { Link } from "react-router-dom";
 
 // Mettez vos 3 captures dans public/projets/ (projet-1.jpg, projet-2.jpg, projet-3.jpg)
 const projets = [
-    { titre: 'Projet 1', image: './public/images/projets/avo.png' },
-    { titre: 'Projet 2', image: './public/images/projets/kaika/kaika1.png' },
-    { titre: 'Projet 3', image: './public/images/projets/ecommerce/Home.png' },
+    { titre: 'Projet 1', image: '/images/projets/avo.png' },
+    { titre: 'Projet 2', image: '/images/projets/kaika/kaika1.PNG' },
+    { titre: 'Projet 3', image: '/images/projets/ecommerce/Home.png' },
 ]
 
 export default function Projet() {
