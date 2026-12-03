@@ -101,7 +101,7 @@ export default function Hero() {
           data-aos="fade-up"
         >
           <a
-            href="/cv.pdf"
+            href="/CV_Mickael_Développeur_Full-Stack.pdf"
             download
             className="inline-flex h-12 w-full font-bold items-center justify-center rounded-full bg-white px-6 text-sm text-black transition-all duration-300 hover:bg-white/85 active:scale-95 sm:w-auto lg:h-10 lg:text-[13px]"
           >
